@@ -1,0 +1,180 @@
+:root{
+  --dark: #0f2933;
+  --muted: #627176;
+  --brand-blue-start: #dff5ff;
+  --brand-blue-end: #cfeff6;
+  --accent-blue: #0098c6;
+}
+
+/* Base */
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  color:var(--dark);
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Header */
+.site-header{ border-bottom: 0; }
+.navbar { padding: 16px 0; }
+.logo{
+  width:44px;
+  height:44px;
+  object-fit:cover;
+  border-radius:10px;
+}
+.brand-text{ font-weight:700; letter-spacing:1px; }
+
+/* HERO */
+.hero{
+  background: linear-gradient(180deg, var(--brand-blue-start) 0%, var(--brand-blue-end) 100%);
+  padding:90px 0;
+}
+.hero-left h1{
+  font-size:3.2rem;
+  font-weight:700;
+  line-height:1;
+  color:#072227;
+}
+@media (max-width:992px){
+  .hero-left h1{ font-size:2.2rem; }
+}
+.hero p.lead{
+  color:var(--muted);
+  margin-top:14px;
+}
+.hero-img{
+  max-height:380px;
+  object-fit:cover;
+  box-shadow: 0 18px 40px rgba(6,18,22,0.06);
+}
+
+/* AWARD box */
+.award{
+  margin-top:-10px; /* slightly overlap hero like in sample */
+  padding-bottom:40px;
+}
+.award-box{
+  border:4px solid var(--accent-blue);
+  border-radius:12px;
+  overflow:hidden;
+  background:#fff;
+}
+.award-box .stat-num{ font-weight:700; font-size:1.2rem; }
+.award-box .stat-label{ color:var(--muted); font-size:0.9rem; }
+
+/* PROJECTS */
+.projects{
+  padding-top:40px;
+  padding-bottom:40px;
+  position:relative;
+}
+.section-title{ font-weight:600; font-size:1.25rem; color:var(--dark); }
+.dots{ color:#a8b0b3; font-size:1.6rem; }
+
+/* decorative small thumbnails (matching the missing icons in your screenshot) */
+.proj-decor-left, .proj-decor-right{
+  width:82px;
+  height:82px;
+  object-fit:cover;
+  border-radius:12px;
+  position:absolute;
+  top:42px;
+  box-shadow: 0 12px 30px rgba(6,18,22,0.06);
+  border: 3px solid rgba(255,255,255,0.9);
+}
+.proj-decor-left{ left:28px; }
+.proj-decor-right{ right:28px; }
+
+/* Hide decorative thumbs on small screens */
+@media (max-width:992px){
+  .proj-decor-left, .proj-decor-right{ display:none; }
+}
+
+/* Project cards */
+.project-card{ border:none; border-radius:10px; overflow:hidden; transition:transform .25s ease, box-shadow .25s ease; }
+.project-card img{ height:220px; object-fit:cover; }
+.project-card:hover{ transform: translateY(-8px); box-shadow: 0 20px 50px rgba(10,20,25,0.06); }
+.card-title{ font-weight:600; color:var(--dark); }
+.card-sub{ color:var(--muted); font-size:0.9rem; }
+
+/* TESTIMONIALS */
+.testimonials{ background:#f7fbfc; padding-bottom:30px; }
+.testimonial-img{ width:100%; height:320px; object-fit:cover; border-radius:12px; }
+.testimonial-card{ border-left:4px solid #b3e3f3; }
+
+/* CONTACT */
+.contact img{ width:100%; height:100%; object-fit:cover; border-radius:12px; }
+
+/* FOOTER */
+.site-footer{ background:#0b1f26; padding:56px 0; color:#cfe9ee; }
+.site-footer h6{ color:#fff; font-weight:600; }
+.site-footer .small, .site-footer li { color:#a3bcc2; }
+
+/* Responsive tweaks */
+@media (max-width:767px){
+  .hero{ padding:48px 0; }
+  .hero-img{ max-height:220px; }
+  .testimonial-img{ height:200px; }
+  .project-card img{ height:160px; }
+}
+
+
+
+
+
+.fade-out { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+.fade-in { opacity: 1 !important; transform: translateY(0) !important; }
+
+.modal-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none; justify-content: center; align-items: center;
+  z-index: 9999; transition: opacity 0.3s ease;
+}
+.modal-backdrop.show { display: flex; animation: fadeIn 0.3s ease forwards; }
+.modal-box {
+  background: #fff; padding: 24px; border-radius: 12px; width: 320px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  animation: slideUp 0.4s ease forwards;
+}
+@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+@keyframes slideUp { from {transform: translateY(40px);opacity:0;} to {transform: translateY(0);opacity:1;} }
+
+.navbar.scrolled {
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+}
+
+
+.nav-link.active {
+  color: var(--accent-blue) !important;
+  font-weight: 600;
+}
+
+
+.projects-row {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 16px;
+  padding-bottom: 8px;
+}
+.projects-row::-webkit-scrollbar {
+  height: 8px;
+}
+.projects-row::-webkit-scrollbar-thumb {
+  background: var(--accent-blue);
+  border-radius: 4px;
+}
+.projects-row::-webkit-scrollbar-track {
+  background: #eee;
+  border-radius: 4px;
+}
+
+.project-card {
+  flex: 0 0 300px; /* chiếm 300px mỗi card */
+}

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LUGAR — Real Estate</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header bg-white">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <span class="brand-text">LUGAR</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-left">
+          <h1>A home is<br>built with love<br>and dreams</h1>
+          <p class="lead">Find your modern family house and your dream home.</p>
+          <div class="mt-4">
+            <a class="btn btn-dark me-2" href="#projects">Our projects</a>
+            <a class="btn btn-outline-dark" href="#contact">Contact us</a>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-right text-center"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARD (ABOUT) -->
+  <section id="about" class="award py-5">
+    <div class="container">
+      <div class="award-box row g-0 align-items-center">
+        <div class="col-md-5">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1200&auto=format&fit=crop" class="img-fluid h-100 w-100 object-cover">
+        </div>
+        <div class="col-md-7 p-4 p-md-5 bg-white">
+          <h3>Award winning real<br>estate company in Dubai</h3>
+          <p class="text-muted">Trusted by hundreds of clients. We build sustainable and modern homes with passion and precision.</p>
+          <div class="d-flex mt-4 stats">
+            <div class="me-5"><div class="stat-num">34+</div><div class="stat-label">Projects</div></div>
+            <div class="me-5"><div class="stat-num">20y</div><div class="stat-label">Experience</div></div>
+            <div><div class="stat-num">12</div><div class="stat-label">Awards</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects py-5 position-relative">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4 class="section-title">Ongoing projects</h4>
+        <div class="dots">• • •</div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card project-card">
+            <img src="9fe6a5f2.avif">
+            <div class="card-body">
+              <h6 class="card-title">Vintage Villa</h6>
+              <p class="card-sub">Dubai Marina</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card project-card">
+            <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?q=80&w=1000&auto=format&fit=crop">
+            <div class="card-body">
+              <h6 class="card-title">Tropical Home</h6>
+              <p class="card-sub">Palm Jumeirah</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card project-card">
+            <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?q=80&w=1000&auto=format&fit=crop">
+            <div class="card-body">
+              <h6 class="card-title">Penthouse</h6>
+              <p class="card-sub">Downtown</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-sm-6 col-md-3">
+          <div class="card project-card">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1000&auto=format&fit=crop">
+            <div class="card-body">
+              <h6 class="card-title">Modern Cube</h6>
+              <p class="card-sub">Business Bay</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-4">
+        </div>
+        <div class="col-md-6">
+          <h5 class="fw-semibold">Contact us</h5>
+          <p class="text-muted">Reach out to learn more about our projects and services.</p>
+          <form id="contactForm">
+            <div class="mb-3"><input type="text" class="form-control" placeholder="Full name" required></div>
+            <div class="mb-3"><input type="email" class="form-control" placeholder="Email address" required></div>
+            <div class="mb-3"><input type="text" class="form-control" placeholder="Phone number"></div>
+            <div class="mb-3"><textarea class="form-control" rows="4" placeholder="Description"></textarea></div>
+            <button class="btn btn-dark" type="submit">Get a quote</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container text-white">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h6>LUGAR</h6>
+          <p class="small">Modern real estate firm. Building better homes for families.</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li>Home</li>
+            <li>Projects</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Contact</h6>
+          <p class="small">info@lugar.example<br>+84 123 4567</p>
+        </div>
+      </div>
+
+      <div class="text-center small text-muted mt-4">
+        © 2025 LOGAN. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
